@@ -21,3 +21,6 @@ google*.html
 # docs/robots.txt
 
 /.quarto/
+*.code-workspace
+
+**/*.quarto_ipynb
