@@ -5,7 +5,7 @@ author: "박영삼"
 date: "2026-12-24"
 toc: true
 categories: [자산불평등, 가계금융복지조사, 한국의사회동향, 청년, 세대간이전]
-image: "fig1_계층별_점유비중.jpg"
+image: "fig1_wealth_share.jpg"
 editor: source
 fig-cap-location: top
 ---
